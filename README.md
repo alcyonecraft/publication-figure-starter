@@ -2,7 +2,13 @@
 
 Restrained, print-calibrated Matplotlib figure templates designed for peer-reviewed papers.
 
-![Before vs After Subgroup Forest Plot](assets/compare_forest.png)
+![Live Showcase Loop](assets/a1_demo.gif)
+
+## Visual Before & After
+
+| Subgroup Forest Plot | Dual ROC & PR Curves | Multi-Group Raincloud |
+| --- | --- | --- |
+| ![Forest Compare](assets/compare_forest.png) | ![ROC Compare](assets/compare_roc.png) | ![Raincloud Compare](assets/compare_raincloud.png) |
 
 ## Included in This Free Starter
 
@@ -18,8 +24,10 @@ python3 01_forest_plot.py
 python3 02_paired_slope.py
 ```
 
-## Full 8-Template Kit + Automated Figure QA
+## Full 8-Template Kit + Automated Figure QA (Launch Offer ~50% Off)
 
 Looking for ranked lollipop charts, ridgeline KDE distributions, hierarchically clustered heatmaps, marginal regression scatters, dual ROC/PR curves with bootstrap CI bands, raincloud plots, and the automated bounding-box / print-size QA checker (`alcyone_style.qa`)?
 
-Get the complete **Alcyone Publication Figure Kit** at: https://alcyonecraft.gumroad.com/l/publication-figure-kit
+- **Alcyone Publication Figure Kit**: https://alcyonecraft.gumroad.com/l/publication-figure-kit
+- **5-in-1 Complete Researcher Suite Bundle**: https://alcyonecraft.gumroad.com/l/complete-researcher-suite
+- Use code **`LAUNCH20`** at checkout for an extra **20% off**.

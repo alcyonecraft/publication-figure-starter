@@ -29,6 +29,7 @@ python3 02_paired_slope.py
 Looking for ranked lollipop charts, ridgeline KDE distributions, hierarchically clustered heatmaps, marginal regression scatters, dual ROC/PR curves with bootstrap CI bands, raincloud plots, and the automated bounding-box / print-size QA checker (`alcyone_style.qa`)?
 
 - **Alcyone Publication Figure Kit**: https://alcyonecraft.gumroad.com/l/publication-figure-kit?utm_source=github&utm_medium=readme&utm_campaign=a1_starter
-- **Alcyone Complete Researcher Suite (5-in-1 Bundle)**: https://alcyonecraft.gumroad.com/l/complete-researcher-suite?utm_source=github&utm_medium=readme&utm_campaign=a1_bundle
+- **Alcyone Complete Researcher Suite (7-in-1 Bundle · $69)**: https://alcyonecraft.gumroad.com/l/complete-researcher-suite?utm_source=github&utm_medium=readme&utm_campaign=a1_bundle
 - **All Alcyone Research Suites**: https://alcyonecraft.gumroad.com/?utm_source=github&utm_medium=readme&utm_campaign=a1_storefront
+- **Free Browser Utilities (De-AI Linter & 7 pt Font Calibrator)**: https://alcyonecraft.github.io/tools.html?utm_source=github&utm_medium=readme&utm_campaign=a1_tools
 - Use code **`GITHUB20`** at checkout for an extra **20% off** (`LAUNCH20` also active).

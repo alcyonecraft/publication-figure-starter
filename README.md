@@ -2,6 +2,8 @@
 
 Restrained, print-calibrated Matplotlib figure templates designed for peer-reviewed papers.
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/alcyonecraft/publication-figure-starter/blob/main/notebooks/01_publication_grade_matplotlib_forest_and_roc.ipynb)
+
 ![Live Showcase Loop](assets/a1_demo.gif)
 
 ## Visual Before & After

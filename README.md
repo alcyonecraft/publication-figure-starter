@@ -31,4 +31,4 @@ Looking for ranked lollipop charts, ridgeline KDE distributions, hierarchically 
 - **Alcyone Publication Figure Kit**: https://alcyonecraft.gumroad.com/l/publication-figure-kit?utm_source=github&utm_medium=readme&utm_campaign=a1_starter
 - **Alcyone Complete Researcher Suite (5-in-1 Bundle)**: https://alcyonecraft.gumroad.com/l/complete-researcher-suite?utm_source=github&utm_medium=readme&utm_campaign=a1_bundle
 - **All Alcyone Research Suites**: https://alcyonecraft.gumroad.com/?utm_source=github&utm_medium=readme&utm_campaign=a1_storefront
-- Use code **`LAUNCH20`** at checkout for an extra **20% off**.
+- Use code **`GITHUB20`** at checkout for an extra **20% off** (`LAUNCH20` also active).

@@ -1,0 +1,19 @@
+{
+  "title": "Alcyone Publication Figure Starter: Print-Calibrated Matplotlib Templates",
+  "upload_type": "software",
+  "license": "MIT",
+  "description": "Restrained, print-calibrated Matplotlib figure templates (>=7 pt typography, Arial/Helvetica defaults, TrueType vector PDF and 400 dpi PNG export) including subgroup forest plots and paired slopegraphs. Free utilities and full suites: https://alcyonecraft.pages.dev/",
+  "keywords": [
+    "scientific-visualization",
+    "matplotlib",
+    "publication-figures",
+    "bioinformatics",
+    "python"
+  ],
+  "creators": [
+    {
+      "name": "Alcyone",
+      "affiliation": "Alcyone Research Craft"
+    }
+  ]
+}

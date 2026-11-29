@@ -1,5 +1,7 @@
 # Alcyone Publication Figure Starter (Free MIT Edition)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24644458.svg)](https://doi.org/10.5281/zenodo.24644458)
+
 Restrained, print-calibrated Matplotlib figure templates designed for peer-reviewed papers.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/alcyonecraft/publication-figure-starter/blob/main/notebooks/01_publication_grade_matplotlib_forest_and_roc.ipynb)
@@ -17,6 +19,7 @@ Restrained, print-calibrated Matplotlib figure templates designed for peer-revie
 - `alcyone_starter_style.py` — Sans-serif Arial/Helvetica defaults, TrueType PDF embedding (`pdf.fonttype = 42`), Soft-Academic Dual-Tone palette, and 400 dpi PNG + vector PDF export.
 - `01_forest_plot.py` — Subgroup Hazard Ratio forest plot with pooled diamond and aligned statistics.
 - `02_paired_slope.py` — Pre/post paired slopegraph with individual trajectories, group median/IQR, and Wilcoxon test annotation.
+- **Automated Figure Print-Size & PNG/PDF QA CLI**: [`alcyone-fig-qa`](https://github.com/alcyonecraft/alcyone-fig-qa) checks `>=7 pt` font calibration, `>=300 DPI`, and Type 3 bitmap font leaks before journal submission.
 
 ## Quickstart
 
